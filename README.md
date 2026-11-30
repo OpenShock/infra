@@ -80,3 +80,11 @@ then run `ALTER EXTENSION timescaledb UPDATE`.
 
 **Public.** Self-hosters pull it. Same licensing as `timescaledb` above: the
 binaries come unmodified from Timescale's apt packages.
+
+## Security
+
+Found a security vulnerability? **Please do not open a public issue.** Report it privately as described in the [OpenShock security policy](https://github.com/OpenShock/.github/blob/master/SECURITY.md).
+
+## Sponsor
+
+You can support the OpenShock dev team here: [Sponsor OpenShock](https://github.com/sponsors/OpenShock)
